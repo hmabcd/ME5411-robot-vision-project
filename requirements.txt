@@ -1,0 +1,10 @@
+# Packages needed by run_all.py (Tasks 1-7).  Verified with Python 3.8.10 and
+# numpy 1.24.4, scipy 1.10.1, pillow 10.4.0, matplotlib 3.7.5, torch 2.4.1.
+#
+# PyTorch is installed separately because the build depends on the computer:
+#   NVIDIA GPU:  python -m pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu124
+#   CPU only:    python -m pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.24
+scipy>=1.10
+pillow>=10
+matplotlib>=3.7

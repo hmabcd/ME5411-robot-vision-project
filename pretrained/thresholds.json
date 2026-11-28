@@ -1,0 +1,6 @@
+{
+  "cnn": 0.952723,
+  "mlp": 0.863737,
+  "svm": -0.085781,
+  "_note": "rejection thresholds: score reached by 95 % of the degraded validation images (predict_chip.py --coverage 0.95, seed 5411)"
+}
